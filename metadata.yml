@@ -23,8 +23,7 @@ Output:
 Output Dimension: 5
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Schistosoma 
-  mansoni from 4 ChEMBL-trained sub-models, plus a quality-weighted consensus 
-  score.
+  mansoni from 4 ChEMBL-trained sub-models, plus a consensus score weighted by sub-model performance and training-set size.
 Tag:
   - Helminth
   - Antimicrobial activity
