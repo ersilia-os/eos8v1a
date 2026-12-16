@@ -22,9 +22,9 @@ Output:
   - Score
 Output Dimension: 5
 Output Consistency: Fixed
-Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 beats 99% of 
-  them) for antimicrobial activity against Schistosoma mansoni from 4 
-  ChEMBL-trained sub-models, plus a consensus score weighted by sub-model 
+Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 
+  beats 99% of them) for antimicrobial activity against Schistosoma mansoni from
+  4 ChEMBL-trained sub-models, plus a consensus score weighted by sub-model 
   performance and training-set size.
 Tag:
   - Helminth
@@ -50,7 +50,7 @@ Docker Architecture:
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos8v1a_v1.sif
 Model Size: 83.0
-Environment Size: 7954.0
+Environment Size: 7967.0
 Image Size: 3928.92
 Computational Performance 1: 38.34
 Computational Performance 2: 30.33
